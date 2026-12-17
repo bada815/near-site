@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bada815.github.io/near-site/sitemap.xml
