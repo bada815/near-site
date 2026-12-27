@@ -1,6 +1,6 @@
 # 내 곁에(Near) 소개 사이트
 
-앱 「내 곁에 · 힘든 날 성경 한 구절」(Near: Bible Verses for Hard Days)의 정적 웹사이트예요.
+앱 「내 곁에 · 힘든 날 성경 한 구절」(Near: Bible for Hard Days)의 정적 웹사이트예요.
 프레임워크와 자바스크립트 없이 HTML과 CSS만 써요. GitHub Pages 주소는
 <https://bada815.github.io/near-site/> 이고, 스토어에 올릴 개인정보처리방침 주소는 아래와 같아요.
 
