@@ -27,7 +27,7 @@ web/                          배포되는 사이트 루트
     fear/     (두려움, fear)
     tired/    (지침, tired)
   assets/css/site.css         디자인 토큰(라이트/다크)과 모든 스타일
-  assets/img/                 아이콘, 파비콘, OG 이미지(og.png 1200x630), topics/<id>.webp 배경
+  assets/img/                 아이콘, 파비콘, OG 이미지(og-2.png 1200x630, og.png는 옛 그림), topics/<id>.webp 배경
   sitemap.xml                 모든 페이지 + ko/en hreflang
   robots.txt, 404.html, .nojekyll
 ```
@@ -47,7 +47,7 @@ web/                          배포되는 사이트 루트
 | 무엇 | 어디 | 어떻게 |
 | --- | --- | --- |
 | 문의 이메일 `{{CONTACT_EMAIL}}` | 모든 HTML(푸터, 개인정보처리방침, 지원) | `.env.release`에 `CONTACT_EMAIL=you@example.com` 을 넣고 `sh tool/fill_site_email.sh path/to/.env.release` 실행. 값이 비어 있거나 이상하면 실패해요. 실행 후 커밋하세요. |
-| 스토어 링크 `#app-store`, `#google-play` | 첫 화면 2곳, 각 주제 페이지(10개) | `<!-- TODO: STORE_URL -->` 주석을 검색해 바로 아래 `href`를 실제 스토어 주소로 바꾸세요. 출시 후에는 "12월 24일 출시 예정 / Coming Dec 24" 문구도 지우거나 바꾸세요. |
+| 스토어 링크 `#app-store`, `#google-play` | 첫 화면 2곳, 각 주제 페이지(10개) | `<!-- TODO: STORE_URL -->` 주석을 검색해 바로 아래 `href`를 실제 스토어 주소로 바꾸세요. 출시 후에는 "곧 만나요 / Coming soon" 문구도 지우거나 바꾸세요. |
 | 네이버·구글 소유 확인 | `web/index.html`의 `<head>` 주석 | 서치어드바이저·서치콘솔에서 받은 코드로 content="TODO"를 바꾸고 주석을 푸세요. |
 
 찾기: `grep -rn "TODO\|{{CONTACT_EMAIL}}" web/`
@@ -64,7 +64,7 @@ web/                          배포되는 사이트 루트
 
 - 아이콘·파비콘은 `design/app-store-1024.png`(실제 앱 아이콘)에서 만들었어요. `design/app-icon-final.png`는 아이콘 네 개를 나란히 놓은 설명용 시트라 그대로 쓰지 않았어요.
 - 주제 배경은 `design/backgrounds/<id>.webp`를 그대로 복사했어요. 모두 위키미디어 커먼즈의 CC0 또는 퍼블릭 도메인이라 표시 의무는 없지만, 각 주제 페이지 아래와 `topics/` 페이지에 출처를 적었어요.
-- OG 이미지(`assets/img/og.png`)는 앱 아이콘 + "내 곁에" + 소개 문구로 만들었어요(Noto Serif KR / Noto Sans KR, OFL).
+- OG 이미지(`assets/img/og-2.png`, 옛 이름이 적힌 `og.png`는 이미 공유된 링크용으로 남김)는 앱 아이콘 + "내 곁에" + 소개 문구로 만들었어요(Noto Serif KR / Noto Sans KR, OFL).
 
 ## 확인이 필요한 내용 (출시 전 점검)
 
