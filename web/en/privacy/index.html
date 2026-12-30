@@ -61,7 +61,7 @@
 <main id="main" class="wrap-narrow section prose">
 <h1>Privacy Policy</h1>
 
-<p class="meta">Effective date: 2026-12-24</p>
+<p class="meta">Effective date: the day the App is released (the date will be added here once set) · Last updated: 2026-12-30</p>
 <p>This policy explains how <strong>the developer of 내 곁에 (Near)</strong> (“we”) handles information in the app “내 곁에 · 힘든 날 성경 한 구절” / “Near: Bible for Hard Days” (the “App”).</p>
 
 <div class="card summary">
@@ -71,6 +71,7 @@
 <li>No ads, no advertising ID (IDFA/AAID), and no tracking across other apps or websites.</li>
 <li>Your chosen feeling topics, saved verses and settings are stored <strong>only on your device</strong>.</li>
 <li>To improve the App, we send only anonymous usage signals to TelemetryDeck (Germany, EU). Your feeling topics, prayers and saved verses are never sent.</li>
+<li>The voice recordings that read verses aloud are downloaded from Cloudflare. This gives Cloudflare your IP address, which any internet connection needs, and the address of the file requested. We do not send your name or any device identifier.</li>
 <li>We do not sell any data or share it for advertising.</li>
 </ul>
 </div>
@@ -81,46 +82,70 @@
 <ul>
 <li>The feeling topics you choose</li>
 <li>Verses you save</li>
-<li>App settings such as font, text size and language display</li>
+<li>App settings such as font, text size, language display, listening and background music</li>
+<li>Your progress in the App, such as how far you have read in “Learn more” and whether you have seen the introduction</li>
+<li>Downloaded voice files (up to about 100 MB; the oldest are removed automatically)</li>
 </ul>
 <p>This data stays in the App's storage on your device. If you have turned on your operating system's device backup (for example iCloud Backup or Google backup), App data may be included in that backup, which is governed by your settings with Apple or Google.</p>
 <h3>b. Anonymous usage signals (sent to TelemetryDeck)</h3>
 <p>To understand how the App is used and make it better, the App automatically sends these signals:</p>
 <ul>
-<li>A feed session summary</li>
+<li>A feed session summary (how many verses you swiped through, not which ones)</li>
 <li>Entering and completing steps of the “Learn more” (four-step gospel introduction)</li>
 <li>Using the text share feature</li>
-<li>Completing onboarding</li>
-<li>Basic technical information such as OS version, device model and app version</li>
+<li>Completing or skipping onboarding</li>
+<li>When you start using the App and how often you use it (first day of use, number of days used, number and length of sessions)</li>
+<li>Basic technical information such as OS version, device model, screen size and app version</li>
+<li>Your device's language, region and time zone, light or dark mode, and display accessibility settings such as text size</li>
 <li>A hashed and salted random identifier, which is not linked to any person</li>
 </ul>
 <p><strong>Never sent:</strong> your feeling topics, prayers, saved verses, anything that identifies you (such as name or email), advertising identifiers, or precise location.</p>
+<h3>c. Information passed on when voice files are downloaded (sent to Cloudflare)</h3>
+<p>The voices that read verses aloud are recordings we made in advance and keep in Cloudflare storage. The App downloads the list of available voices when it opens. When you tap “Listen” or preview a voice, it downloads the recording for that verse and the one to be read next. Cloudflare then receives:</p>
+<ul>
+<li>Information needed for any internet connection, such as your IP address and the time of the request</li>
+<li>The address of the requested file (which includes the voice, language and Bible verse location) and the app name (“Near”)</li>
+</ul>
+<p>No cookies, device identifiers, names or feeling topics are sent with the request, and we do not keep our own record of who listened to which verse. Downloaded files stay on your device and are reused. If a file cannot be downloaded, your device's own voice reads the verse.</p>
 
 <h2 id="purpose">2. Why we use it</h2>
 <p>Anonymous usage signals are used only to find problems and learn which features help, so we can improve the App. They are not used for advertising, marketing, building individual profiles, or combining with other data.</p>
+<p>Information passed on when voice files are downloaded is used only to deliver those files to your device.</p>
 
 <h2 id="retention">3. How long we keep it</h2>
 <ul>
 <li>On-device data stays on your device until you delete it in the App or uninstall the App. Uninstalling removes the App's data from the device (copies in an OS backup follow your backup settings).</li>
 <li>Anonymous usage signals are kept only as long as needed to improve the App and are deleted once no longer needed or when the App is discontinued. Storage and deletion at our processor (TelemetryDeck) also follow TelemetryDeck's policies.</li>
+<li>Information passed on when voice files are downloaded: we do not keep it ourselves. Cloudflare handles and keeps it under <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare's Privacy Policy</a>.</li>
 </ul>
 
 <h2 id="third-party">4. Sharing and processors</h2>
 <p>We do not sell or provide your information to third parties, and we do not share it for advertising, except where required by law.</p>
-<p>We use one processor for anonymous usage statistics:</p>
+<p>We use these processors to run the App:</p>
 <div class="table-wrap"><table>
 <thead><tr><th scope="col">Processor</th><th scope="col">Task</th></tr></thead>
-<tbody><tr><td>TelemetryDeck GmbH</td><td>Collecting and aggregating anonymous app usage statistics</td></tr></tbody>
+<tbody><tr><td>TelemetryDeck GmbH</td><td>Collecting and aggregating anonymous app usage statistics</td></tr>
+<tr><td>Cloudflare, Inc.</td><td>Storing and delivering voice files</td></tr></tbody>
 </table></div>
 
-<h2 id="transfer">5. International transfer (TelemetryDeck, Germany)</h2>
+<h2 id="transfer">5. International transfer</h2>
+<h3>a. Anonymous usage signals (TelemetryDeck, Germany)</h3>
 <ul>
 <li>Recipient: TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germany · <a href="https://telemetrydeck.com/privacy" rel="noopener">telemetrydeck.com/privacy</a></li>
 <li>Country: Germany (European Union)</li>
 <li>Data: the anonymous usage signals listed in 1b</li>
 <li>When and how: sent over the internet using encrypted HTTPS while you use the App</li>
 <li>Purpose and retention: as in sections 2 and 3</li>
-<li>How to refuse: there is not yet an in-app switch for these signals. You can stop using or uninstall the App, or use it with your device offline, since every verse is included in the App. Refusing does not limit any App feature.</li>
+<li>How to refuse: there is not yet an in-app switch for these signals. You can stop using or uninstall the App. Every verse is included in the App, so you can also use it offline, but signals from that time may be sent when you reconnect.</li>
+</ul>
+<h3>b. Information passed on when voice files are downloaded (Cloudflare, United States and other countries)</h3>
+<ul>
+<li>Recipient: Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA · <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a></li>
+<li>Countries: the United States, the European Economic Area and other countries where Cloudflare runs servers</li>
+<li>Data: the information listed in 1c</li>
+<li>When and how: sent over the internet using encrypted HTTPS when you open the App and when you listen to or preview a voice</li>
+<li>Purpose and retention: as in sections 2 and 3</li>
+<li>How to refuse: there is not yet an in-app switch. Nothing is sent while your device is offline. New voice files cannot be downloaded then, so your device's own voice reads the verses. Everything else works as usual.</li>
 </ul>
 
 <h2 id="security">6. Security</h2>
@@ -146,7 +171,10 @@
 </ul>
 
 <h2 id="changes">11. Changes</h2>
-<p>If this policy changes, we will post the update on this page before it takes effect. This policy is effective from 2026-12-24.</p>
+<p>If this policy changes, we will post the update on this page before it takes effect. This policy takes effect on the day the App is released.</p>
+<ul>
+<li>2026-12-30: Added the information passed on when voice files are downloaded (Cloudflare), described the anonymous usage signals in more detail, and changed the effective date to the App's release day.</li>
+</ul>
 </main>
 <footer class="site-footer">
 <div class="wrap">
